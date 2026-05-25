@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Profile{% endblock %}
+
+{% block body %}
+
+<h1>Mon Profil</h1>
+
+<p>
+    Bienvenue {{ app.user.firstName }}
+</p>
+
+<p>
+    Email : {{ app.user.email }}
+</p>
+
+{% endblock %}
